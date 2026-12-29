@@ -33,7 +33,7 @@ Cleaned, transformed, and analysed a sales dataset to evaluate business performa
 
 ## Dashboard Preview
 
-*Dashboard screenshot will be displayed here.*
+<img width="1431" height="802" alt="Screenshot of Applause Sales Intelligence   Business Performance Analysis Dashboard" src="https://github.com/user-attachments/assets/b1e8f859-d2b9-4eae-9961-dc1852073b0a" />
 
 ## Project Files
 The Power BI dashboard file (.pbix) is available in this repository. Download it and open it using Microsoft Power BI Desktop to explore the interactive report.
